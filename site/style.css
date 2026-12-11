@@ -177,7 +177,7 @@ body.is-locked { overflow: hidden; }
 .main-nav__link {
   display: block;
   padding: 10px;
-  font-size: 18px;
+  font-size: var(--menu-title-size);
   font-weight: 500;
   line-height: normal;
   white-space: nowrap;
